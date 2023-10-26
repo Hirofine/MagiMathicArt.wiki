@@ -4,15 +4,15 @@ Bienvenue sur le wiki officiel de MagiMathicArt, un logiciel PWA (Progressive We
 
 ## Sommaire
 
-- [Installation](installation.md)
-- [Tutoriel](tutoriel.md)
-- [Fonctionnalités Clés](fonctionnalites.md)
-- [Documentation Technique](documentation.md)
-- [Contribuer](contribuer.md)
-- [FAQ](faq.md)
-- [Support](support.md)
-- [Changements Récents](changelog.md)
-- [Ressources Supplémentaires](ressources.md)
+- [Installation](installation)
+- [Tutoriel](tutoriel)
+- [Fonctionnalités Clés](fonctionnalites)
+- [Documentation Technique](documentation)
+- [Contribuer](contribuer)
+- [FAQ](faq)
+- [Support](support)
+- [Changements Récents](changelog)
+- [Ressources Supplémentaires](ressources)
 
 ## À Propos de MagiMathicArt
 
