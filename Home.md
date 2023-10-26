@@ -1,3 +1,5 @@
+## Ceci est une ebauche du wiki, il sert juste à mettre en place les éléments nécessaire et est à completer au fur et à mesure du developpement de l'application. 
+
 # MagiMathicArt Wiki
 
 Bienvenue sur le wiki officiel de MagiMathicArt, un logiciel PWA (Progressive Web App) permettant de créer des coloriages magiques mathématiques. Ce wiki vise à fournir des informations complètes sur l'utilisation, la contribution au projet, et l'accès aux ressources pour stimuler votre créativité mathématique.
